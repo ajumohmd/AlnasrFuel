@@ -1,0 +1,75 @@
+<!--================================================================================
+// File: res/navigation/nav_graph.xml
+// Description: The application's navigation graph with corrected package names.
+//================================================================================-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+    
+
+    <!-- Login Fragment Destination -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.alnasrfuel.userinterface.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/login_fragment">
+        <!-- Action to navigate to the Main Fragment after successful login -->
+        <action
+            android:id="@+id/action_loginFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <!-- Main Fragment Destination -->
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.alnasrfuel.userinterface.MainFragment"
+        android:label="Main Menu"
+        tools:layout="@layout/main_fragment">
+        <!-- Actions to navigate to other pages -->
+        <action
+            android:id="@+id/action_mainFragment_to_openingStockFragment"
+            app:destination="@id/openingStockFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_refuelFragment"
+            app:destination="@id/refuelFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_dailyDataFragment"
+            app:destination="@id/dailyDataFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_closingStockFragment"
+            app:destination="@id/closingStockFragment" />
+    </fragment>
+
+    <!-- Opening Stock Fragment Destination -->
+    <fragment
+        android:id="@+id/openingStockFragment"
+        android:name="com.example.alnasrfuel.userinterface.OpeningStockFragment"
+        android:label="Opening Stock"
+        tools:layout="@layout/opening_stock_fragment" />
+
+    <!-- Placeholder for Refuel Fragment -->
+    <fragment
+        android:id="@+id/refuelFragment"
+        android:name="com.example.alnasrfuel.userinterface.RefuelFragment"
+        android:label="Refuel"
+        tools:layout="@layout/refuel_fragment" />
+
+    <!-- Placeholder for Daily Data Fragment -->
+    <fragment
+        android:id="@+id/dailyDataFragment"
+        android:name="com.example.alnasrfuel.userinterface.DailyDataFragment"
+        android:label="Daily Data"
+        tools:layout="@layout/data_fragment" />
+
+    <!-- Placeholder for Closing Stock Fragment -->
+    <fragment
+        android:id="@+id/closingStockFragment"
+        android:name="com.example.alnasrfuel.userinterface.ClosingStockFragment"
+        android:label="Closing Stock"
+        tools:layout="@layout/closing_stock_fragment" />
+
+</navigation>

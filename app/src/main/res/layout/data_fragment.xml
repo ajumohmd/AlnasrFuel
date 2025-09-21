@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <!-- Filter Buttons -->
+    <HorizontalScrollView
+        android:paddingTop="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button android:id="@+id/btn_today" android:text="Today" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btn_thisweek" android:text="This Week" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btn_lastweek" android:text="Last Week" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btn_thismonth" android:text="This Month" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btn_lastmonth" android:text="Last Month" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Table for Data -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <TableLayout
+            android:id="@+id/table_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:stretchColumns="*">
+
+            <!-- Header Row -->
+            <TableRow android:background="#CCCCCC">
+                <TextView android:text="No" android:textStyle="bold" android:padding="8dp" android:layout_width="60dp" />
+                <TextView android:text="Fuel Type" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Liters" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Vehicle ID" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Driver" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Vehicle Type" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Destination" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Odometer" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Opening Stock" android:textStyle="bold" android:padding="8dp"/>
+                <TextView android:text="Closing Stock" android:textStyle="bold" android:padding="8dp"/>
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+</LinearLayout>

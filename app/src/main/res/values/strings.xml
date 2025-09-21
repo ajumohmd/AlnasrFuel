@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AlNasr Fuel</string>
+
+    <!-- Add this array for the fuel type spinner -->
+    <string-array name="fuel_types">
+        <item>Diesel</item>
+        <item>Petrol</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

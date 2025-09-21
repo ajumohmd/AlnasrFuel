@@ -1,0 +1,10 @@
+<!--================================================================================
+// File: app/src/main/res/drawable/rounded_input.xml
+// Description: Drawable for rounded input fields.
+//================================================================================-->
+<!--?xml version="1.0" encoding="utf-8"?-->
+ <shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="8dp" />
+    <solid android:color="@android:color/white" />
+    <stroke android:width="1dp" android:color="#CCCCCC" />
+</shape>
